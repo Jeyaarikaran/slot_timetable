@@ -115,7 +115,7 @@ Execute the program using runserver command.
 </tr>
 <tr>
 <td align="center">5.</td>
-<td align="center">19EN613C</td>
+<td align="center">19CY708</td>
 <td>Career Deveiopment Skills (CAREER)</td>
 </tr>
 <tr>
